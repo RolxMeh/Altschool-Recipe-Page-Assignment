@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <meta charset="UTF-8"> <!-- Meta tag required -->
+        <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Homemade Jollof Rice Recipe</title>
+
+        <!-- External Stylesheet -->
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-
-        <!-- ===================== HEADER SECTION ===================== -->
-        <header>
+        <!-- HEADER SECTION -->
+        <header id="main-header" class="header">
             <h1>Homemade Jollof Rice</h1>
             <p>
                 A rich, flavourful West African rice dish cooked in a
@@ -16,27 +18,27 @@
             </p>
         </header>
 
-        <!-- ===================== RECIPE DETAILS ===================== -->
-        <section>
+        <!-- RECIPE DETAILS -->
+        <section id="recipe-details" class="recipe-details card">
             <h2>Recipe Details</h2>
-            <p><strong>Prep Time:</strong> 15 mins</p>
-            <p><strong>Cook Time:</strong> 45 mins</p>
-            <p><strong>Servings:</strong> 4 people</p>
-            <p><strong>Difficulty:</strong> <em>Easy</em></p>
+            <div class="details-grid">
+                <p><strong>Prep Time:</strong> 15 mins</p>
+                <p><strong>Cook Time:</strong> 45 mins</p>
+                <p><strong>Servings:</strong> 4 people</p>
+                <p><strong>Difficulty:</strong> <em>Easy</em></p>
+            </div>
         </section>
 
-        <!-- ===================== IMAGE SECTION ===================== -->
-        <section>
+        <!-- IMAGE -->
+        <section id="image-section" class="image-section card">
             <h2>Dish Preview</h2>
-            <img
-                    src="assets/jollof-rice.png"
-                    alt="Plate of Nigerian Jollof Rice"
-                    width="350"
-            >
+            <img src="assets/jollof-rice.png"
+                 alt="Plate of Nigerian Jollof Rice"
+                 class="preview-img">
         </section>
 
-        <!-- ===================== INGREDIENTS SECTION ===================== -->
-        <section>
+        <!-- INGREDIENTS -->
+        <section id="ingredients" class="ingredients card">
             <h2>Ingredients</h2>
             <ul>
                 <li>3 cups of long-grain parboiled rice</li>
@@ -51,33 +53,31 @@
             </ul>
         </section>
 
-        <!-- ===================== INSTRUCTIONS SECTION ===================== -->
-        <section>
+        <!-- INSTRUCTIONS -->
+        <section id="instructions" class="instructions card">
             <h2>Instructions</h2>
             <ol>
                 <li>Heat oil in a pot and sauté onions until fragrant.</li>
                 <li>Add the tomato pepper mix and fry until it reduces.</li>
                 <li>Season with curry, thyme, salt, and seasoning cubes.</li>
-                <li>Pour in the chicken stock and bring to a boil.</nli>
+                <li>Pour in the chicken stock and bring to a boil.</li>
                 <li>Add the rice, stir once, and cover the pot tightly.</li>
                 <li>Cook on low heat until the rice absorbs the liquid.</li>
                 <li>Fluff the rice gently and serve warm.</li>
             </ol>
         </section>
 
-        <!-- ===================== TIPS SECTION (OPTIONAL) ===================== -->
-        <section>
+        <!-- TIPS -->
+        <section id="tips" class="tips card">
             <h2>Tips</h2>
             <p>
-                For best results, cook on
-                <mark>low heat</mark>
-                .
+                For best results, cook on <mark>low heat</mark>.
                 This allows the rice to absorb the stew properly and prevents burning.
             </p>
         </section>
 
-        <!-- ===================== BONUS: NUTRITION + LINK ===================== -->
-        <section>
+        <!-- NUTRITION -->
+        <section id="nutrition" class="nutrition card">
             <h2>Nutrition Facts (Approx.)</h2>
             <p><u>Per serving:</u></p>
             <ul>

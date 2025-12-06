@@ -1,0 +1,98 @@
+/* ======================== GLOBAL STYLES ======================== */
+body {
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff7f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    color: #d6452f;
+}
+
+a {
+    color: #d6452f;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ======================== HEADER (ID selector used) ======================== */
+#main-header {
+    text-align: center;
+    background-color: #ffe4d6;
+    padding: 30px 20px;
+    border-bottom: 3px solid #d6452f;
+}
+
+/* ======================== CARD (class) ======================== */
+.card {
+    background: #ffffff;
+    margin: 20px auto;
+    padding: 20px;
+    width: 85%;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(170, 102, 72, 0.15);
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* ======================== RECIPE DETAILS (ID) ======================== */
+#recipe-details .details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+/* ======================== IMAGE SECTION (ID) ======================== */
+#image-section .preview-img {
+    width: 100%;
+    max-width: 350px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+    border: 3px solid #d6452f;
+}
+
+/* ======================== INGREDIENTS (ID) ======================== */
+#ingredients ul {
+    padding-left: 25px;
+    list-style-type: disc;
+}
+
+/* ======================== INSTRUCTIONS (ID) ======================== */
+#instructions ol {
+    padding-left: 25px;
+}
+
+/* ======================== TIPS (ID) ======================== */
+#tips mark {
+    background-color: #ffdfb8;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+/* ======================== NUTRITION (ID) ======================== */
+#nutrition ul {
+    padding-left: 25px;
+}
+
+/* ======================== SMALL RESPONSIVE TWEAKS ======================== */
+@media (max-width: 600px) {
+    .card {
+        width: 94%;
+        padding: 16px;
+    }
+    #recipe-details .details-grid {
+        grid-template-columns: 1fr;
+    }
+}
